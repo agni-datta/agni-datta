@@ -1,6 +1,14 @@
+---
+title: README
+aliases: README
+linter-yaml-title-alias: README
+date created: Tuesday, August 18th 2026, 11:04:55 am
+date modified: Wednesday, October 14th 2026, 3:27:48 am
+---
+
 <!-- @format -->
 
-# agni-datta
+## agni-datta
 
 I study theoretical computer science, especially cryptography and complexity theory.
 
