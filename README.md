@@ -1,5 +1,3 @@
-<!-- @format -->
-
 ## agni-datta
 
 I study theoretical computer science, especially cryptography and complexity theory.

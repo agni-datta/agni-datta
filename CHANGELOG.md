@@ -1,11 +1,3 @@
----
-title: CHANGELOG
-linter-yaml-title-alias: CHANGELOG
-date created: Friday, July 11th 2025, 6:54:20 pm
-date modified: Wednesday, October 14th 2026, 3:27:48 am
-aliases: CHANGELOG
----
-
 ## CHANGELOG
 
 ### TL;DR - Important Changes Only
